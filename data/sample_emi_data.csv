@@ -1,0 +1,6 @@
+age,gender,marital_status,education,monthly_salary,employment_type,years_of_employment,company_type,house_type,monthly_rent,family_size,dependents,school_fees,college_fees,travel_expenses,groceries_utilities,other_monthly_expenses,existing_loans,current_emi_amount,credit_score,bank_balance,emergency_fund,emi_scenario,requested_amount,requested_tenure,emi_eligibility,max_monthly_emi
+35,Male,Married,Graduate,65000,Private,8,MNC,Own,0,4,2,5000,0,3000,12000,2000,Yes,6000,720,45000,10000,Personal Loan EMI,200000,24,Eligible,15000
+29,Female,Single,Post Graduate,48000,Private,5,Startup,Rented,10000,3,0,0,0,4000,10000,1500,No,0,780,20000,5000,E-commerce Shopping EMI,80000,12,High_Risk,7000
+42,Male,Married,Graduate,95000,Government,15,PSU,Own,0,5,3,7000,0,5000,15000,3000,Yes,8000,810,85000,20000,Vehicle EMI,500000,48,Eligible,22000
+31,Female,Single,Graduate,40000,Private,6,MNC,Rented,9000,2,1,0,0,2500,8000,1200,No,0,680,10000,2000,Education EMI,150000,36,Not_Eligible,4000
+45,Male,Married,Professional,120000,Self-employed,20,Private,Own,0,4,2,10000,0,6000,20000,4000,Yes,10000,830,150000,30000,Home Appliances EMI,250000,24,Eligible,25000
